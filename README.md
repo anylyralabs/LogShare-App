@@ -1,3 +1,6 @@
+# 测试项目，已作废
+
+
 <div align="center">
 
 <img src="electron/build/icon.png" width="104" alt="LogShare App" />
