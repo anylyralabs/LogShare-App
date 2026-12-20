@@ -17,7 +17,7 @@
 [![typescript](https://img.shields.io/badge/TypeScript-5.9-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![tailwindcss](https://img.shields.io/badge/Tailwind-3.4-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![capacitor](https://img.shields.io/badge/Capacitor-8-119EFF?logo=capacitor&logoColor=white)](https://capacitorjs.com/)
-[![license](https://img.shields.io/badge/license-MIT-16a34a)](#-许可)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 </div>
 
@@ -364,7 +364,7 @@ logshare-app/
 
 ## 📄 许可
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
 
 <div align="center">
 <sub>基于 <a href="https://github.com/NingZeStudio/LogShare-Front-Template">LogShare Front Template</a> 构建</sub>
